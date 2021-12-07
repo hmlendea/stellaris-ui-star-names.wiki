@@ -1,0 +1,33 @@
+# Quantity
+ - Asteroid Postfixes: 33
+ - Asteroid Prefixes: 98
+ - Black Holes: 34
+ - Nebulas: 761
+ - Stars: 16362
+
+# Sources
+ - A Song of Ice and Fire
+ - Age of Wonders: Planetfall
+ - CoCominium
+ - Dark Pirates
+ - Distant Worlds
+ - Doctor Who
+ - Elite Dangerous
+ - Eons of War
+ - EVE Online
+ - Galactic Civilizations
+ - Master or Orion
+ - No Man's Sky
+ - Pax Nova
+ - Predestination
+ - Remnants of the Precursors
+ - Sins of a Solar Empire
+ - Star Ruler 2
+ - Star Trek
+ - Star Wars
+ - StarCraft
+ - Stargate
+ - The Elder Scrolls
+ - Void Bastards
+ - Real life
+ - Procedurally generated
