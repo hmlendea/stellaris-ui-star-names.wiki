@@ -1,11 +1,12 @@
-# Quantity
+
+Quantity:
  - Asteroid Postfixes: 33
  - Asteroid Prefixes: 98
  - Black Holes: 34
  - Nebulas: 761
- - Stars: 16362
+ - Stars: 17287
 
-# Sources
+Themes:
  - A Song of Ice and Fire
  - Age of Wonders: Planetfall
  - CoCominium
@@ -20,6 +21,8 @@
  - No Man's Sky
  - Pax Nova
  - Predestination
+ - Procedurally generated
+ - Real life
  - Remnants of the Precursors
  - Sins of a Solar Empire
  - Star Ruler 2
@@ -29,5 +32,3 @@
  - Stargate
  - The Elder Scrolls
  - Void Bastards
- - Real life
- - Procedurally generated
