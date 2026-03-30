@@ -2,9 +2,9 @@
 Quantity:
  - Asteroid Postfixes: 33
  - Asteroid Prefixes: 98
- - Black Holes: 34
- - Nebulas: 761
- - Stars: 17287
+ - Black Holes: 54
+ - Nebulas: 862
+ - Stars: 33482
 
 Themes:
  - A Song of Ice and Fire
